@@ -1,0 +1,79 @@
+\documentclass[11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,mexico,es-lcroman]{babel}  
+\usepackage{xeCJK}
+\usepackage{graphicx}
+\usepackage {mathtools}
+\usepackage{enumerate}
+\usepackage{mathrsfs}
+\usepackage{multicol}
+\usepackage{amsmath,amsthm,amsfonts,amssymb}
+\usepackage{utopia} %font utopia imported
+\usetheme{CambridgeUS}
+\usecolortheme{dolphin}
+
+%%Comandos propios
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\dtecho}{\right\rceil}
+\newcommand{\itecho}{\left\lceil}
+\newcommand{\ipiso}{\left\lfloor}
+\newcommand{\dpiso}{\right\rfloor}
+
+% set colors
+\definecolor{myNewColorA}{RGB}{126,12,110}
+\definecolor{myNewColorB}{RGB}{165,85,154}
+\definecolor{myNewColorC}{RGB}{203,158,197}
+\setbeamercolor*{palette primary}{bg=myNewColorC}
+\setbeamercolor*{palette secondary}{bg=myNewColorB, fg = white}
+\setbeamercolor*{palette tertiary}{bg=myNewColorA, fg = white}
+\setbeamercolor*{titlelike}{fg=myNewColorA}
+\setbeamercolor*{title}{bg=myNewColorA, fg = white}
+\setbeamercolor*{item}{fg=myNewColorA}
+\setbeamercolor*{caption name}{fg=myNewColorA}
+\usefonttheme{professionalfonts}
+\usepackage[numbers]{natbib}
+\usepackage{hyperref}
+%------------------------------------------------------------
+\titlegraphic{\includegraphics[height=1.5cm]{memes/sosprendido.jpg}}
+
+\setbeamertemplate{caption}[numbered]
+\setbeamerfont{title}{size=\large}
+\setbeamerfont{subtitle}{size=\small}
+\setbeamerfont{author}{size=\small}
+\setbeamerfont{date}{size=\small}
+\setbeamerfont{institute}{size=\small}
+\title{Estructuras Discretas}
+\author{Vargas Pérez Eduardo}
+
+\institute[]{Facultad de Ciencias}
+\date[\today]{\today}
+
+\begin{document}
+
+    \begin{frame}
+        \titlepage
+    \end{frame}
+    %%INTRODUCCIÓN
+    \begin{frame}{Teorema de Vizing \cite{Tecpa}}
+    En una gráfica arbitraria, tenemos que $\Delta(G)\leq\chi'(G)\leq \Delta(G)+1$
+    \end{frame}
+
+    \begin{frame}{Ejemplo}
+        Ejemplo de ecuación: $x +2 =6$
+        \begin{align*}
+            x+2&=6 &\text{Despejando}\\
+            x &= 6-2 &\text{Restando}\\
+            x &= 4 &
+        \end{align*}
+        
+        
+        
+    \end{frame}
+    \begin{frame}[allowframebreaks]
+        \frametitle{Bibliografía}
+        \bibliographystyle{plainnat}
+        \bibliography{referencias}
+    \end{frame}
+\end{document}
